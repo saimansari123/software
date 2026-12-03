@@ -1,0 +1,1 @@
+{"description":"GiftWALA Local Business Software — laptop local version (Node.js, no external dependencies). Apna data data pack se import karke http://localhost:3000 par dikhata hai.","name":"giftwala-local-app","private":true,"scripts":{"dev":"node server.mjs","import":"node import-data.mjs","start":"node server.mjs"},"type":"module","version":"1.0.0"}

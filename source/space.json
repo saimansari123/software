@@ -1,0 +1,8 @@
+{
+  "runtime": "typescript",
+  "platformVersion": 31,
+  "entry": "client/dist/index.html",
+  "name": "GiftWALA Local Business Software",
+  "slug": "giftwala-local-business-software",
+  "managedCronJobs": ["giftwala-weekly-auto-backup"]
+}

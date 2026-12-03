@@ -1,0 +1,2 @@
+Courier,Account No,API URL,Active,API Key Saved (flag only)
+PostEx,1000056145,https://api.postex.pk/services/integration/api/order/v1/get-all-order,Yes,Yes — re-enter locally

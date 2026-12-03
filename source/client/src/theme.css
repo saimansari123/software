@@ -1,0 +1,123 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap');
+@import "tailwindcss";
+@import "tailwindcss-safe-area";
+
+@theme {
+  --text-xs: 12px;
+  --text-xs--line-height: 16px;
+  --text-sm: 13.5px;
+  --text-sm--line-height: 20px;
+  --text-base: 15.5px;
+  --text-base--line-height: 24px;
+  --text-lg: 18px;
+  --text-lg--line-height: 26px;
+  --text-xl: 20px;
+  --text-xl--line-height: 28px;
+  --text-2xl: 24px;
+  --text-2xl--line-height: 30px;
+  --text-3xl: 30px;
+  --text-3xl--line-height: 36px;
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-display: "Plus Jakarta Sans", "Inter", system-ui, sans-serif;
+}
+
+:root {
+  color-scheme: light dark;
+  --bg: #faf8f3;
+  --surface: #ffffff;
+  --surface2: #f3efe6;
+  --text: #16130e;
+  --dim: #6e675c;
+  --border: #e3dcc9;
+  --accent: #9a7b14;
+  --gold: #c9a227;
+  --gold-soft: #f5ecd2;
+  --good: #1e7a4f;
+  --good-soft: #e2f2e8;
+  --bad: #b3402a;
+  --bad-soft: #fbe9e4;
+  --warn: #a05c07;
+  --warn-soft: #fdf0da;
+  --info: #205d8a;
+  --info-soft: #e3eef7;
+  --radius: 12px;
+  --space-surface: var(--surface);
+  --space-surface-alt: var(--surface2);
+  --space-muted: var(--dim);
+  --space-border: var(--border);
+  --space-accent: var(--accent);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #12100c;
+    --surface: #1d1a15;
+    --surface2: #272219;
+    --text: #f2ecdd;
+    --dim: #a89e8a;
+    --border: #3a3425;
+    --accent: #d9b545;
+    --gold: #c9a227;
+    --gold-soft: #38300f;
+    --good: #4cc084;
+    --good-soft: #14301f;
+    --bad: #e07a5f;
+    --bad-soft: #3d1d13;
+    --warn: #e0a34c;
+    --warn-soft: #3a2a0d;
+    --info: #6fb3e0;
+    --info-soft: #16283a;
+  }
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+  body {
+    font-family: var(--font-sans);
+    font-variant-numeric: tabular-nums;
+    letter-spacing: -0.011em;
+    line-height: 1.5;
+  }
+  button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) {
+    min-height: 2.25rem;
+  }
+  /* Headings & display numbers use Jakarta */
+  h1, h2, h3, h4 {
+    letter-spacing: -0.02em;
+  }
+  /* Lucide icons: consistent stroke & alignment everywhere */
+  svg.lucide {
+    flex-shrink: 0;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+  letter-spacing: -0.022em;
+}
+.font-sans {
+  font-family: var(--font-sans);
+}
+
+/* Barcode / parcel labels print: sirf label sheet print hoti hai,
+   baqi app print mein nazar nahi aata. */
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  #print-sheet,
+  #print-sheet * {
+    visibility: visible;
+  }
+  #print-sheet {
+    position: absolute;
+    inset: 0;
+    overflow: visible;
+    background: #ffffff;
+  }
+}
